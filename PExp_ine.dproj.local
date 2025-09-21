@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2019/10/09 15:05:56.000.891,=C:\Users\Ricar\Documents\RAD Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2019/10/09 15:08:14.000.430,C:\Users\Ricar\Documents\RAD Studio\Projects\Exp_INE\Principal.dfm=C:\Users\Ricar\Documents\RAD Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>2019/10/09 15:08:14.000.430,C:\Users\Ricar\Documents\RAD Studio\Projects\Exp_INE\Principal.pas=C:\Users\Ricar\Documents\RAD Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2019/10/09 15:09:06.000.559,C:\Users\Ricar\Documents\RAD Studio\Projects\Exp_INE\PExp_ine.dproj=C:\Users\Ricar\Documents\RAD Studio\Projects\Project1.dproj</Transaction>
+    <Transaction>2019/10/09 15:25:58.000.666,=C:\Users\Ricar\Documents\RAD Studio\Projects\Exp_INE\Unit1.pas</Transaction>
+    <Transaction>2019/10/09 15:44:18.000.484,C:\Users\Ricar\Documents\RAD Studio\Projects\Exp_INE\Estados.pas=C:\Users\Ricar\Documents\RAD Studio\Projects\Exp_INE\Unit1.pas</Transaction>
+    <Transaction>2019/10/09 15:44:18.000.484,C:\Users\Ricar\Documents\RAD Studio\Projects\Exp_INE\Estados.dfm=C:\Users\Ricar\Documents\RAD Studio\Projects\Exp_INE\Unit1.dfm</Transaction>
+    <Transaction>2019/10/15 14:10:14.000.994,=C:\Users\Ricar\Documents\RAD Studio\Projects\Exp_INE\Unit1.pas</Transaction>
+    <Transaction>2019/10/15 14:11:48.000.556,C:\Users\Ricar\Documents\RAD Studio\Projects\Exp_INE\Modulos.pas=C:\Users\Ricar\Documents\RAD Studio\Projects\Exp_INE\Unit1.pas</Transaction>
+    <Transaction>2019/10/15 14:11:48.000.556,C:\Users\Ricar\Documents\RAD Studio\Projects\Exp_INE\Modulos.dfm=C:\Users\Ricar\Documents\RAD Studio\Projects\Exp_INE\Unit1.dfm</Transaction>
+    <Transaction>2019/10/15 14:17:53.000.684,=C:\Users\Ricar\Documents\RAD Studio\Projects\Exp_INE\Unit1.pas</Transaction>
+    <Transaction>2019/10/15 14:18:55.000.541,C:\Users\Ricar\Documents\RAD Studio\Projects\Exp_INE\Regiones.pas=C:\Users\Ricar\Documents\RAD Studio\Projects\Exp_INE\Unit1.pas</Transaction>
+    <Transaction>2019/10/15 14:18:55.000.541,C:\Users\Ricar\Documents\RAD Studio\Projects\Exp_INE\Regiones.dfm=C:\Users\Ricar\Documents\RAD Studio\Projects\Exp_INE\Unit1.dfm</Transaction>
+    <Transaction>2019/11/13 15:12:10.000.923,=C:\Users\Ricar\Documents\RAD Studio\Projects\Exp_INE\Unit1.pas</Transaction>
+    <Transaction>2019/11/13 15:13:56.000.337,C:\Users\Ricar\Documents\RAD Studio\Projects\Exp_INE\Unit1.dfm=C:\Users\Ricar\Documents\RAD Studio\Projects\Exp_INE\Empleados.dfm</Transaction>
+    <Transaction>2019/11/13 15:13:56.000.337,C:\Users\Ricar\Documents\RAD Studio\Projects\Exp_INE\Unit1.pas=C:\Users\Ricar\Documents\RAD Studio\Projects\Exp_INE\Empleados.pas</Transaction>
+    <Transaction>2019/11/15 07:24:50.000.573,=C:\Users\Ricar\Documents\RAD Studio\Projects\Exp_INE\Unit1.pas</Transaction>
+    <Transaction>2019/11/15 07:25:05.000.090,C:\Users\Ricar\Documents\RAD Studio\Projects\Exp_INE\Unit1.pas=C:\Users\Ricar\Documents\RAD Studio\Projects\Exp_INE\Bitacora.pas</Transaction>
+    <Transaction>2019/11/15 07:25:05.000.090,C:\Users\Ricar\Documents\RAD Studio\Projects\Exp_INE\Unit1.dfm=C:\Users\Ricar\Documents\RAD Studio\Projects\Exp_INE\Bitacora.dfm</Transaction>
+  </Transactions>
+</BorlandProject>
